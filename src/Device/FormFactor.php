@@ -27,7 +27,7 @@ enum FormFactor: string
 
     case automotive = 'Automotive';
 
-    case xr = 'Xr';
+    case xr = 'XR';
 
     case unknown = '';
 }
