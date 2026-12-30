@@ -14,6 +14,7 @@ declare(strict_types = 1);
 namespace UaResult\Device;
 
 use Override;
+use UaArchitecture\Architecture;
 use UaData\CompanyInterface;
 use UaDeviceType\TypeInterface;
 use UaResult\Bits\Bits;

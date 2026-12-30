@@ -18,9 +18,7 @@ use Rector\DeadCode\Rector\Property\RemoveDefaultValueFromAssignedPropertyRector
 use Rector\DeadCode\Rector\StaticCall\RemoveParentCallWithoutParentRector;
 use Rector\DeadCode\Rector\StmtsAwareInterface\RemoveDeadInstanceOfAssertRector;
 use Rector\Php80\Rector\Class_\AnnotationToAttributeRector;
-use Rector\Php84\Rector\MethodCall\NewMethodCallWithoutParenthesesRector;
 use Rector\PHPUnit\CodeQuality\Rector\Class_\PreferPHPUnitThisCallRector;
-use Rector\PHPUnit\CodeQuality\Rector\Class_\YieldDataProviderRector;
 use Rector\PHPUnit\CodeQuality\Rector\ClassMethod\NoSetupWithParentCallOverrideRector;
 use Rector\PHPUnit\CodeQuality\Rector\FuncCall\AssertFuncCallToPHPUnitAssertRector;
 use Rector\ValueObject\PhpVersion;
@@ -37,9 +35,6 @@ return RectorConfig::configure()
         typeDeclarations: true,
         typeDeclarationDocblocks: true,
         namedArgs: true,
-        instanceOf: true,
-        if: true,
-        earlyReturn: true,
         phpunitCodeQuality: true,
         phpunitNarrowAsserts: true,
         phpunitMockToStub: true,
@@ -52,14 +47,11 @@ return RectorConfig::configure()
         RemoveAlwaysTrueIfConditionRector::class,
         RemoveParentCallWithoutParentRector::class,
         AnnotationToAttributeRector::class,
-        NewMethodCallWithoutParenthesesRector::class,
         RemoveDeadInstanceOfAssertRector::class,
         RemoveDefaultValueFromAssignedPropertyRector::class,
         PreferPHPUnitThisCallRector::class,
         AssertFuncCallToPHPUnitAssertRector::class,
-        YieldDataProviderRector::class,
         NoSetupWithParentCallOverrideRector::class,
-        NewMethodCallWithoutParenthesesRector::class,
     ])
     ->withoutParallel()
     ->withMemoryLimit('2048M');

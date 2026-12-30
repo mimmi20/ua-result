@@ -15,10 +15,10 @@ namespace UaResultTest\Device;
 
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
 use UaData\CompanyInterface;
 use UaDeviceType\Type;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UaResult\Device\Device;
 use UaResult\Device\DisplayInterface;
 
@@ -71,7 +71,7 @@ final class DeviceTest extends TestCase
         assert($brand instanceof CompanyInterface);
         assert($display instanceof DisplayInterface);
         $device = new Device(
-            architecture: Architecture::from($architecture),
+            architecture: Architecture::fromName($architecture),
             deviceName: $deviceName,
             marketingName: $marketingName,
             manufacturer: $manufacturer,
