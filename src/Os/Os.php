@@ -15,8 +15,8 @@ namespace UaResult\Os;
 
 use BrowserDetector\Version\VersionInterface;
 use Override;
+use UaBits\Bits;
 use UaData\CompanyInterface;
-use UaResult\Bits\Bits;
 use UnexpectedValueException;
 
 final class Os implements OsInterface

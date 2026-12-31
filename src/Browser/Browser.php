@@ -15,9 +15,9 @@ namespace UaResult\Browser;
 
 use BrowserDetector\Version\VersionInterface;
 use Override;
+use UaBits\Bits;
 use UaBrowserType\Type;
 use UaData\CompanyInterface;
-use UaResult\Bits\Bits;
 use UnexpectedValueException;
 
 final class Browser implements BrowserInterface

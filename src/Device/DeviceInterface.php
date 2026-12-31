@@ -13,9 +13,10 @@ declare(strict_types = 1);
 
 namespace UaResult\Device;
 
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaData\CompanyInterface;
 use UaDeviceType\TypeInterface;
-use UaResult\Bits\Bits;
 
 interface DeviceInterface
 {

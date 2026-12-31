@@ -14,9 +14,9 @@ declare(strict_types = 1);
 namespace UaResult\Browser;
 
 use BrowserDetector\Version\VersionInterface;
+use UaBits\Bits;
 use UaBrowserType\TypeInterface;
 use UaData\CompanyInterface;
-use UaResult\Bits\Bits;
 use UnexpectedValueException;
 
 interface BrowserInterface
