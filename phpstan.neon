@@ -127,8 +127,6 @@ parameters:
       identifier: symplify.requiredInterfaceContractNamespace
     -
       identifier: shipmonk.deadMethod
-    -
-      identifier: shipmonk.deadEnumCase
 
 services:
   errorFormatter.sarif:
