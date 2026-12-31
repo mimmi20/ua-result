@@ -16,9 +16,9 @@ namespace UaResultTest\Browser;
 use BrowserDetector\Version\VersionInterface;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
+use UaBits\Bits;
 use UaBrowserType\Type;
 use UaData\CompanyInterface;
-use UaResult\Bits\Bits;
 use UaResult\Browser\Browser;
 use UnexpectedValueException;
 

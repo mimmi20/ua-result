@@ -15,9 +15,9 @@ namespace UaResult\Device;
 
 use Override;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaData\CompanyInterface;
 use UaDeviceType\TypeInterface;
-use UaResult\Bits\Bits;
 
 final class Device implements DeviceInterface
 {

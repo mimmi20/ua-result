@@ -16,9 +16,9 @@ namespace UaResultTest\Device;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaData\CompanyInterface;
 use UaDeviceType\Type;
-use UaResult\Bits\Bits;
 use UaResult\Device\Device;
 use UaResult\Device\DisplayInterface;
 
